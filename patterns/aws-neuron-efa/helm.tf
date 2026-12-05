@@ -10,7 +10,7 @@ resource "helm_release" "neuron" {
   name             = "neuron"
   repository       = "oci://public.ecr.aws/neuron"
   chart            = "neuron-helm-chart"
-  version          = "1.11.2"
+  version          = "1.12.0"
   namespace        = "neuron"
   create_namespace = true
   wait             = false
