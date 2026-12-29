@@ -8,7 +8,7 @@ terraform {
     }
     okta = {
       source  = "okta/okta"
-      version = "~> 8.0.0"
+      version = "~> 8.1.0"
     }
     kubernetes = {
       source  = "hashicorp/kubernetes"
